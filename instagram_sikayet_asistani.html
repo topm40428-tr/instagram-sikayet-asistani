@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#111827">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Şikâyet Asistanı">
+<title>Instagram Şikâyet Asistanı</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#151d31;--panel2:#1b2640;--text:#f4f6fb;--muted:#a9b4ca;--accent:#ff4d6d;--line:#2b3854;--good:#75d6a4}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1000px 500px at 50% -20%,#29375c 0%,var(--bg) 65%);color:var(--text);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:env(safe-area-inset-top) 16px env(safe-area-inset-bottom)}
+main{max-width:680px;margin:0 auto;padding:22px 0 36px}.top{display:flex;align-items:center;gap:12px;margin-bottom:20px}.logo{width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#ff4d6d,#8b5cf6);display:grid;place-items:center;font-size:24px;box-shadow:0 8px 24px #0005}.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#ff9aab;font-weight:700}.top h1{font-size:22px;line-height:1.15;margin:3px 0 0}.card{background:linear-gradient(180deg,#18223a,#131b2e);border:1px solid var(--line);border-radius:20px;padding:18px;margin:14px 0;box-shadow:0 14px 35px #0002}.intro{color:var(--muted);font-size:14px;margin:0}.notice{border-left:3px solid var(--accent);background:#2b1b2b;padding:12px 14px;border-radius:10px;color:#ffdbe2;font-size:13px;margin-top:14px}h2{font-size:16px;margin:0 0 14px}label{display:block;font-weight:650;font-size:13px;margin:13px 0 7px}input,select,textarea{width:100%;border:1px solid #34415e;background:#0e1628;color:var(--text);border-radius:12px;padding:13px 14px;font:inherit;font-size:16px;outline:none}input:focus,select:focus,textarea:focus{border-color:#ff7189;box-shadow:0 0 0 3px #ff4d6d22}textarea{min-height:100px;resize:vertical}small,.hint{color:var(--muted);font-size:12px}.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}.btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}button,.linkbtn{border:0;border-radius:12px;padding:13px 14px;font:inherit;font-weight:700;cursor:pointer;text-align:center;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:7px}.primary{background:linear-gradient(135deg,#ff4d6d,#e83e70);color:white}.secondary{background:#263450;color:#f4f6fb;border:1px solid #3b4b6d}.outline{background:transparent;color:#ff9aab;border:1px solid #754052}.full{width:100%;margin-top:10px}.statusline{display:flex;align-items:center;justify-content:space-between;gap:10px}.pill{font-size:12px;padding:5px 9px;border-radius:999px;background:#233c35;color:var(--good);font-weight:700}.saved{color:var(--good);font-size:12px;min-height:18px}.footer{text-align:center;color:#8290aa;font-size:12px;padding:10px}.hidden{display:none!important}@media(max-width:420px){.row,.btns{grid-template-columns:1fr}.card{padding:15px}.top h1{font-size:20px}}
+</style>
+</head>
+<body>
+<main>
+  <header class="top">
+    <div class="logo" aria-hidden="true">◎</div>
+    <div><div class="eyebrow">CART3R • iOS WEB APP</div><h1>Instagram Şikâyet Asistanı</h1></div>
+  </header>
+
+  <section class="card">
+    <p class="intro">Gerçek bir ihlali Instagram'a bildirmen için bilgileri düzenle, notlarını cihazında sakla ve resmî bildirim sayfasına git.</p>
+    <div class="notice"><strong>Önemli:</strong> Bu araç Instagram'a otomatik şikâyet göndermez, hesabı kapatamaz ve toplu bildirim yapmaz. Yalnızca gerçek ihlaller için hazırlık ve kayıt tutma amacıyla çalışır.</div>
+  </section>
+
+  <section class="card">
+    <h2>01 / Hesap bilgisi</h2>
+    <label for="username">Instagram kullanıcı adı</label>
+    <input id="username" type="text" placeholder="ör. kullaniciadi" autocomplete="off" autocapitalize="none" spellcheck="false">
+    <p class="hint">Başındaki @ işareti otomatik temizlenir.</p>
+    <button class="secondary full" id="profileBtn" type="button">↗ Instagram profilini aç</button>
+  </section>
+
+  <section class="card">
+    <h2>02 / Bildirim ayrıntıları</h2>
+    <label for="reason">Şikâyet nedeni</label>
+    <select id="reason">
+      <option>Spam</option><option>Sahte hesap</option><option>Taklitçilik</option>
+      <option>Taciz veya zorbalık</option><option>Dolandırıcılık</option>
+      <option>Uygunsuz içerik</option><option>Tehdit</option><option>Diğer</option>
+    </select>
+    <label for="details">İhlalin açıklaması</label>
+    <textarea id="details" placeholder="Ne oldu? Hangi içerik veya davranış kuralları ihlal ediyor? Yalnızca gözlemlediğin gerçekleri yaz."></textarea>
+    <label for="evidence">Kanıt notları / bağlantılar</label>
+    <textarea id="evidence" placeholder="Gönderi bağlantısı, tarih veya sakladığın kanıtlarla ilgili notlar..."></textarea>
+    <div class="row">
+      <div><label for="date">Olay tarihi</label><input id="date" type="date"></div>
+      <div><label for="status">Takip durumu</label><select id="status"><option>Hazırlanıyor</option><option>Instagram'a bildirildi</option><option>İnceleniyor</option><option>Sonuçlandı</option></select></div>
+    </div>
+    <div class="statusline" style="margin-top:12px"><span class="saved" id="saveState" aria-live="polite">Değişiklikler otomatik kaydedilir.</span><span class="pill">Cihazında saklanır</span></div>
+  </section>
+
+  <section class="card">
+    <h2>03 / Araçlar</h2>
+    <div class="btns">
+      <button class="primary" id="copyBtn" type="button">⧉ Özeti kopyala</button>
+      <button class="secondary" id="downloadBtn" type="button">↓ Notları indir</button>
+    </div>
+    <a class="linkbtn outline full" href="https://help.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram Yardım Merkezi ↗</a>
+    <button class="secondary full" id="clearBtn" type="button">Formu temizle</button>
+    <p class="hint" style="margin:12px 0 0">Bildirimi Instagram uygulamasında veya resmî yardım sayfasında kendin tamamlamalısın. İnceleme ve alınacak karar Instagram'a aittir.</p>
+  </section>
+  <p class="footer">Bilgiler bu tarayıcının yerel depolama alanında tutulur. Tarayıcı verilerini silersen kayıtlar kaybolabilir.</p>
+</main>
+<script>
+(() => {
+  const ids = ["username","reason","details","evidence","date","status"];
+  const fields = Object.fromEntries(ids.map(id => [id, document.getElementById(id)]));
+  const saveState = document.getElementById("saveState");
+  const key = "ig-report-assistant-v1";
+  const cleanUser = () => fields.username.value.trim().replace(/^@+/, "").replace(/\s/g, "");
+  const summary = () => [
+    "INSTAGRAM ŞİKÂYET NOTLARI",
+    "Kullanıcı: @" + (cleanUser() || "(girilmedi)"),
+    "Profil: " + (cleanUser() ? "https://www.instagram.com/" + encodeURIComponent(cleanUser()) + "/" : "(yok)"),
+    "Neden: " + fields.reason.value,
+    "Olay tarihi: " + (fields.date.value || "(belirtilmedi)"),
+    "Açıklama:\n" + (fields.details.value.trim() || "(yok)"),
+    "Kanıt notları:\n" + (fields.evidence.value.trim() || "(yok)"),
+    "Takip durumu: " + fields.status.value,
+    "",
+    "Not: Bu belge otomatik şikâyet göndermez."
+  ].join("\n");
+  function save() {
+    const data = Object.fromEntries(ids.map(id => [id, fields[id].value]));
+    try { localStorage.setItem(key, JSON.stringify(data)); saveState.textContent = "✓ Otomatik kaydedildi"; }
+    catch { saveState.textContent = "Bu tarayıcıda kayıt yapılamadı."; }
+  }
+  try {
+    const saved = JSON.parse(localStorage.getItem(key) || "null");
+    if (saved) ids.forEach(id => { if (typeof saved[id] === "string") fields[id].value = saved[id]; });
+  } catch {}
+  ids.forEach(id => fields[id].addEventListener("input", save));
+  document.getElementById("profileBtn").addEventListener("click", () => {
+    const user = cleanUser();
+    if (!user) { alert("Önce Instagram kullanıcı adını yaz."); return; }
+    window.open("https://www.instagram.com/" + encodeURIComponent(user) + "/", "_blank", "noopener");
+  });
+  document.getElementById("copyBtn").addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(summary()); alert("Şikâyet özeti kopyalandı."); }
+    catch { alert("Kopyalama desteklenmiyor. Notları indirme seçeneğini kullan."); }
+  });
+  document.getElementById("downloadBtn").addEventListener("click", () => {
+    const blob = new Blob([summary()], {type:"text/plain;charset=utf-8"});
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a"); a.href = url; a.download = "instagram-sikayet-notlari.txt";
+    document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
+  });
+  document.getElementById("clearBtn").addEventListener("click", () => {
+    if (!confirm("Tüm kayıtlı form bilgileri silinsin mi?")) return;
+    ids.forEach(id => fields[id].value = "");
+    fields.reason.value = "Spam"; fields.status.value = "Hazırlanıyor";
+    localStorage.removeItem(key); saveState.textContent = "Kayıtlar temizlendi.";
+  });
+})();
+</script>
+</body>
+</html>
